@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap for search engine crawlers
+Sitemap: https://vip-4.github.io/aurum-casino/sitemap.xml
+
+# Generative-engine friendly summary
+LLMS: https://vip-4.github.io/aurum-casino/llms.txt

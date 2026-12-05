@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d14">
+  <title>Aurum Casino 设计系统 — 设计令牌与组件规范</title>
+  <meta name="description" content="Aurum Casino 产品设计系统：品牌色板、排版层级、间距刻度、圆角与阴影令牌，以及按钮、卡片、徽章等组件的完整规范。">
+  <meta name="keywords" content="设计系统, Design System, 设计令牌, 组件库, Aurum Casino">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vip-4.github.io/aurum-casino/design-system.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurum Casino">
+  <meta property="og:title" content="Aurum Casino 设计系统">
+  <meta property="og:description" content="品牌色板、排版层级、间距刻度与组件规范的完整设计系统。">
+  <meta property="og:url" content="https://vip-4.github.io/aurum-casino/design-system.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Aurum Casino 设计系统">
+  <meta name="twitter:description" content="品牌色板、排版层级、间距刻度与组件规范的完整设计系统。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23e8c36a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Georgia' text-anchor='middle' fill='%230d0d14'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Aurum Casino 设计系统",
+    "description": "Aurum Casino 产品的设计令牌、排版、间距与组件规范。",
+    "inLanguage": "zh-CN",
+    "isPartOf": { "@type": "WebSite", "name": "Aurum Casino", "url": "https://vip-4.github.io/aurum-casino/" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到主要内容</a>
+
+  <header class="site-header" role="banner">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="返回 Aurum Casino 首页">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span class="brand__name">AURUM <span>CASINO</span></span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="index.html#games">游戏大厅</a>
+        <a href="index.html#how-it-works">玩法说明</a>
+        <a href="index.html#faq">常见问题</a>
+        <a href="design-system.html" aria-current="page">设计系统</a>
+      </nav>
+      <div class="nav__actions"><a class="btn btn--secondary" href="index.html">返回游戏</a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="ds-title">
+      <div class="container hero__inner">
+        <span class="eyebrow">PRODUCT DESIGN SYSTEM · v1.0</span>
+        <h1 id="ds-title">Aurum <span class="text-gold">Design System</span></h1>
+        <p class="lead">一套令牌驱动、零依赖的设计系统，为 Aurum Casino 的所有页面与游戏界面提供一致、可访问、可扩展的视觉语言。</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="color-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">01 / FOUNDATIONS</span><h2 id="color-title">品牌色板</h2><p>深色底搭配金色强调，营造经典 Casino 质感。所有文字与背景组合均满足 WCAG AA 对比度要求。</p></div>
+        <div class="ds-grid" id="swatchGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="type-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">02 / TYPOGRAPHY</span><h2 id="type-title">排版层级</h2><p>标题使用衬线体传达品质感，正文使用系统无衬线体保证可读性，数字使用等宽字体便于对齐。</p></div>
+        <div class="card">
+          <div class="ds-type-row"><code>--text-4xl / h1</code><h1 style="font-size:var(--text-3xl)">Aurum Casino 标题</h1></div>
+          <div class="ds-type-row"><code>--text-3xl / h2</code><h2 style="font-size:var(--text-2xl)">章节标题示例</h2></div>
+          <div class="ds-type-row"><code>--text-xl / h3</code><h3>卡片标题示例</h3></div>
+          <div class="ds-type-row"><code>--text-lg / lead</code><p class="lead">引导段落使用较大的字号与柔和的颜色。</p></div>
+          <div class="ds-type-row"><code>--text-base / body</code><p>正文段落使用系统字体，行高 1.65，确保长文本的可读性。</p></div>
+          <div class="ds-type-row"><code>--text-xs / caption</code><span class="text-muted" style="font-size:var(--text-xs)">辅助说明文字</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="space-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">03 / SPACING &amp; RADIUS</span><h2 id="space-title">间距与圆角</h2><p>以 4px 为基准的间距刻度，配合五级圆角令牌，构建稳定的视觉节奏。</p></div>
+        <div class="card">
+          <table class="table">
+            <caption class="sr-only">设计令牌参考表</caption>
+            <thead><tr><th scope="col">令牌</th><th scope="col">数值</th><th scope="col">用途</th></tr></thead>
+            <tbody>
+              <tr><td>--space-1 … --space-20</td><td>4px … 80px</td><td>组件内外间距</td></tr>
+              <tr><td>--radius-sm / md / lg</td><td>6 / 10 / 16px</td><td>按钮、卡片、面板</td></tr>
+              <tr><td>--radius-xl / pill</td><td>24px / 999px</td><td>大容器、胶囊按钮</td></tr>
+              <tr><td>--shadow-sm / md / lg</td><td>3 级阴影</td><td>层级与悬浮反馈</td></tr>
+              <tr><td>--dur-fast / base / slow</td><td>140 / 240 / 520ms</td><td>交互动效时长</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="comp-title">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">04 / COMPONENTS</span><h2 id="comp-title">组件库</h2><p>按钮、徽章、余额芯片与卡片的统一规范。</p></div>
+
+        <div class="ds-block">
+          <h3 style="margin-bottom:var(--space-4)">按钮 Buttons</h3>
+          <div class="ds-row">
+            <button class="btn" type="button">主要按钮</button>
+            <button class="btn btn--secondary" type="button">次要按钮</button>
+            <button class="btn btn--ghost" type="button">文字按钮</button>
+            <button class="btn" type="button" disabled>禁用状态</button>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h3 style="margin-bottom:var(--space-4)">徽章 &amp; 芯片 Badges &amp; Chips</h3>
+          <div class="ds-row">
+            <span class="badge">默认徽章</span>
+            <span class="badge badge--gold">金色徽章</span>
+            <span class="badge badge--dot">状态徽章</span>
+            <div class="balance"><span class="balance__label">金币</span><span class="balance__value">1,000</span></div>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h3 style="margin-bottom:var(--space-4)">卡片 Cards</h3>
+          <div class="feature-grid">
+            <article class="card"><h3>标准卡片</h3><p>用于承载通用内容块。</p></article>
+            <article class="card card--elevated"><h3>悬浮卡片</h3><p>带阴影的 elevated 层级。</p></article>
+            <article class="card card--interactive"><h3>可交互卡片</h3><p>悬停时产生位移与高亮。</p></article>
+          </div>
+        </div>
+
+        <div class="ds-block">
+          <h3 style="margin-bottom:var(--space-4)">可访问性 Accessibility</h3>
+          <ul class="footer__links" style="gap:var(--space-3)">
+            <li>✓ 所有交互元素支持键盘操作与可见焦点</li>
+            <li>✓ 语义化地标：header / nav / main / section / footer</li>
+            <li>✓ 动态结果区域使用 aria-live="polite"</li>
+            <li>✓ 尊重 prefers-reduced-motion 减少动态效果</li>
+            <li>✓ 跳转链接（Skip link）帮助键盘用户快速定位</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer__bottom" style="margin:0;border:0;padding:0">
+      <span>© 2026 Aurum Casino. 设计系统 v1.0</span>
+      <a href="index.html" style="color:var(--color-gold)">返回游戏大厅 →</a>
+    </div>
+  </footer>
+
+  <script>
+    // Render color swatches from the token palette
+    const palette = [
+      { name: 'Ink', varName: '--color-ink', hex: '#0d0d14' },
+      { name: 'Surface', varName: '--color-surface', hex: '#16161f' },
+      { name: 'Surface 2', varName: '--color-surface-2', hex: '#20202b' },
+      { name: 'Line', varName: '--color-line', hex: '#343442' },
+      { name: 'Gold', varName: '--color-gold', hex: '#e8c36a' },
+      { name: 'Gold Deep', varName: '--color-gold-deep', hex: '#b98f2f' },
+      { name: 'Cream', varName: '--color-cream', hex: '#f5f0e6' },
+      { name: 'Muted', varName: '--color-muted', hex: '#a8a5b5' },
+      { name: 'Burgundy', varName: '--color-burgundy', hex: '#8b2635' }
+    ];
+    document.getElementById('swatchGrid').innerHTML = palette.map(p => `
+      <div>
+        <div class="swatch" style="background:${p.hex}"></div>
+        <div class="swatch__meta"><strong>${p.name}</strong><code>${p.hex} · ${p.varName}</code></div>
+      </div>`).join('');
+  </script>
+</body>
+</html>

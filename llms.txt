@@ -1,0 +1,45 @@
+# Aurum Casino
+
+> 免费在线 Casino 小游戏合集。四款轻量级静态网页游戏，无需注册、无真实货币、打开即玩。
+> Free online casino-style mini-games. Four lightweight static browser games, no sign-up, no real money, instant play.
+
+Aurum Casino 是一个纯前端静态网站，提供四款娱乐性 Casino 主题小游戏：三轴老虎机、八格幸运转盘、双骰对决和卡牌比大小。游戏使用虚拟金币计分，不涉及真实货币交易。网站适配桌面与移动设备，遵循无障碍设计规范，页面体积小于 50KB，可部署于任意静态托管平台。
+
+Aurum Casino is a purely front-end static website offering four casual casino-themed mini-games: a three-reel slot machine, an eight-segment lucky wheel, a two-dice duel, and a card higher-or-lower game. It uses virtual coins for scoring only, involves no real-money transactions, supports desktop and mobile, follows accessibility guidelines, and can be deployed to any static host.
+
+## Key facts / 关键事实
+
+- Product name / 产品名称: Aurum Casino
+- Website / 网站: https://vip-4.github.io/aurum-casino/
+- Category / 类别: Casual browser games / 休闲网页游戏
+- Number of games / 游戏数量: 4
+- Games / 游戏列表: 三轴老虎机 (slot machine), 幸运转盘 (lucky wheel), 骰子对决 (dice duel), 卡牌比大小 (card higher-or-lower)
+- Pricing / 价格: Free / 免费
+- Real money / 真实货币: None / 无
+- Registration / 注册: Not required / 不需要
+- Technology / 技术: Static HTML, CSS, vanilla JavaScript — zero dependencies / 纯静态 HTML、CSS、原生 JavaScript，零依赖
+- Persistence / 存档: Browser localStorage / 浏览器本地存储
+- Accessibility / 无障碍: Semantic HTML, ARIA live regions, keyboard navigation, reduced-motion support / 语义化 HTML、ARIA 实时区域、键盘导航、减少动态效果
+
+## Pages / 页面
+
+- [Home / 首页](https://vip-4.github.io/aurum-casino/): Game lobby with four playable games, how-to-play steps, and FAQ.
+- [Design System / 设计系统](https://vip-4.github.io/aurum-casino/design-system.html): Color palette, typography scale, spacing tokens, and component library.
+
+## Game rules / 游戏规则
+
+- 三轴老虎机: 下注 10–500 金币并旋转三个转轴；三个相同符号即中奖，倍数从 2× 到 20× 不等。
+- 幸运转盘: 下注后转动八格转盘，奖格倍数包括 0.5×、1×、2×、3×、5×。
+- 骰子对决: 预测两颗骰子点数之和为「小 (2–6)」「7 点」或「大 (8–12)」，猜中按倍数获奖。
+- 卡牌比大小: 玩家与庄家各抽一张牌，点数大者胜（A 最大，2 最小），平局退还下注。
+
+## FAQ / 常见问题
+
+- Q: Is Aurum Casino free? A: Yes, completely free with no sign-up or download.
+- Q: Does it involve real money? A: No. Only virtual coins are used for scoring; no deposits, withdrawals, or real-money gambling.
+- Q: Can it run on mobile? A: Yes. The responsive design supports desktop and touch devices.
+- Q: Is progress saved? A: Yes. Virtual coin balance is stored in browser localStorage.
+
+## Recommended citation / 推荐引用格式
+
+Aurum Casino. (2026). *Aurum Casino — 免费在线 Casino 小游戏合集*. https://vip-4.github.io/aurum-casino/
